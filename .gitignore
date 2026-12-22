@@ -1,0 +1,19 @@
+
+# Python virtual environment
+myenv/
+venv/
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Node dependencies
+node_modules/
+frontend/node_modules/
+
+# Environment variables
+.env
+
+# VS Code settings
+.vscode/
